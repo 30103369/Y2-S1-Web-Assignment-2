@@ -42,7 +42,6 @@ export default function NavMenus()
                         }
                     </ul>
                 </div>
-            </div>
         </nav>
     )
 }
